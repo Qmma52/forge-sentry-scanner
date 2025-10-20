@@ -1,0 +1,19 @@
+{
+  "scanned_from": "https://forge-sentry.example",
+  "crawl_count": 1,
+  "analyzed_count": 1,
+  "crawl": [
+    {
+      "url": "https://forge-sentry.example",
+      "error": "HTTPSConnectionPool(host='forge-sentry.example', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fc5c6c1bcb0>: Failed to resolve 'forge-sentry.example' ([Errno -2] Name or service not known)\"))"
+    }
+  ],
+  "analysis": [
+    {
+      "url": "https://forge-sentry.example",
+      "timestamp": 1760978203.8466341,
+      "error": "HTTPSConnectionPool(host='forge-sentry.example', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fc5c64a2c10>: Failed to resolve 'forge-sentry.example' ([Errno -2] Name or service not known)\"))"
+    }
+  ],
+  "timestamp": 1760978203.8625023
+}

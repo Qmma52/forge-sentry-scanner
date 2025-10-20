@@ -1,0 +1,19 @@
+{
+  "scanned_from": "http://192.168.100.31:8080",
+  "crawl_count": 1,
+  "analyzed_count": 1,
+  "crawl": [
+    {
+      "url": "http://192.168.100.31:8080",
+      "error": "HTTPConnectionPool(host='192.168.100.31', port=8080): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f9ce05c3cb0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+    }
+  ],
+  "analysis": [
+    {
+      "url": "http://192.168.100.31:8080",
+      "timestamp": 1760977158.712145,
+      "error": "HTTPConnectionPool(host='192.168.100.31', port=8080): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f9ce040e990>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+    }
+  ],
+  "timestamp": 1760977158.728674
+}
